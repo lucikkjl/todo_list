@@ -1,17 +1,43 @@
-# todo_list
+# App To-Do List (Lista de Tarefas)
 
-A new Flutter project.
+## Sobre o Autor
+Nome: Luciana
+Turma: 5ª Fase de Análise e Desenvolvimento de Sistemas - Faculdade Senac Joinville
 
-## Getting Started
+## Screenshots do Aplicativo
+Abaixo estão as capturas de tela que demonstram o aplicativo em diferentes estados de funcionamento:
 
-This project is a starting point for a Flutter application.
+* Lista vazia:
+  ![Lista vazia](assets/lista-vazia.png)
 
-A few resources to get you started if this is your first Flutter project:
+* Com tarefas pendentes:
+  ![Tarefas pendentes](assets/tarefas-pendentes.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* Com tarefas concluídas:
+  ![Tarefas marcadas como concluídas](assets/tarefas-concluidas.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Funcionalidades Implementadas
+Este projeto foi desenvolvido como parte da Atividade Prática 7 e contempla os seguintes requisitos:
+* Adição de novas tarefas através de um campo de texto.
+* Exibição da lista de tarefas dinamicamente.
+* Mensagem de aviso exibida automaticamente quando a lista se encontra vazia.
+* Marcação de tarefas como concluídas através de uma caixa de seleção, aplicando o efeito de texto riscado.
+* Remoção de tarefas individuais da lista.
+* Bônus Implementado: Contador na barra superior que exibe em tempo real o total de tarefas e quantas já foram concluídas.
+* Gerenciamento de estado realizado com StatefulWidget e manipulação correta através do método setState().
+
+## Instruções de Execução
+Para testar e rodar o projeto localmente na sua máquina, siga os passos abaixo:
+
+1. Certifique-se de ter o ambiente Flutter devidamente instalado e configurado.
+2. Clone este repositório executando o seguinte comando no terminal:
+   git clone https://github.com/[seu-usuario]/todo-list.git
+
+3. Navegue até o diretório do projeto:
+   cd todo-list
+
+4. Baixe as dependências do projeto:
+   flutter pub get
+
+5. Execute o aplicativo em um emulador ou dispositivo físico conectado:
+   flutter run
